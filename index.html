@@ -22,13 +22,19 @@ button{background:#1DB954;border:none;padding:12px 20px;border-radius:20px;font-
 </div>
 <div class="box">
 <h2>Tambayan Chat</h2>
-<p>Mag-iwan kayo ng message dito:</p>
-<input type="text" placeholder="Pangalan mo" style="padding:10px;width:90%;border-radius:10px"><br><br>
-<input type="text" placeholder="Message mo..." style="padding:10px;width:90%;border-radius:10px"><br><br>
-<button>Send</button>
+<p>Mag-iwan kayo ng message dito:</p><div id="chat-box"></div>
+<input type="text"id="name" placeholder="Pangalan mo" style="padding:10px;width:90%;border-radius:10px"><br><br>
+<input type="text"id="msg" placeholder="Message mo..." placeholder="Message mo..." style="padding:10px;width:90%;border-radius:10px"><br><br>
+<button onclick="sendMsg()">Send</button>
 </div>
 <div class="box">
 <p>Made by Dongs - Quezon City</p>
-</div>
+</div><script>
+function sendMsg(){
+var n=document.getElementById("name").value;
+var m=document.getElementById("msg").value;
+document.getElementById("chat-box").innerHTML+="<p><b>"+n+":</b> "+m+"</p>";
+}
+</script>
 </body>
 </html>
